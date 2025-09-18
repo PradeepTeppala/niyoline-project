@@ -69,7 +69,7 @@ function Header() {
             <div className="email-info">
               <TfiEmail className="email-icon" />
               <div className="email-data">
-                <h4>Email Us</h4>
+                <h4>Email </h4>
                 <p>info@niyolineemail.com</p>
               </div>
             </div>
